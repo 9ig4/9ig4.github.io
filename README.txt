@@ -10,7 +10,6 @@ Switched from using PBR -> Lambert materials
 Resolution cap at 1080p
 Texture filtering
 Merged still objects and shared shapes and materials
-Added room culling
 Improved frame timing and memory use
 
 Changes:
