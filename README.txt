@@ -14,5 +14,6 @@ Improved frame timing and memory use
 
 Changes:
 Removed half of AI characters
+Added an FPS counter
 Used lossy PNG compression to significantly reduce size of images
 You can now touch grass
